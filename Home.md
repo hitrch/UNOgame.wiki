@@ -1,4 +1,4 @@
-UNOgame wiki!
+# UNOgame wiki!
 
 Воплощение карточной игры Uno в виде MOG(Multiplayer Online Game).  
 #   
